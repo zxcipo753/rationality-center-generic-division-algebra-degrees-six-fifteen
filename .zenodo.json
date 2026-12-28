@@ -1,0 +1,29 @@
+{
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "title": "Rationality of the center of the generic division algebra in degrees six and fifteen",
+  "publication_date": "2026-12-29",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "Peng, Qian",
+      "orcid": "0009-0009-2486-2485",
+      "affiliations": []
+    },
+    {
+      "name": "Wu, Peiwei",
+      "orcid": "0009-0008-3096-1669",
+      "affiliations": []
+    }
+  ],
+  "description": "<p>For every field <em>k</em>, we prove that the centers of the generic division algebras of degrees six and fifteen are rational over <em>k</em> of transcendence degrees 37 and 226, respectively. In degree six we impose the condition that the eigenlines of one generic matrix lie on a common Segre variety. A linear section of the space of factored columns makes the generic incidence fiber rational after adjoining one variable. The other projection leads to unordered points on a product of Severi–Brauer varieties. For coprime odd degrees satisfying an explicit numerical bound, the center in product degree is a pure extension of an independent compositum of the two centers. For degree fifteen we prove a separate stabilization bound using pentagons on five vertices. A signed permutation comparison of the exterior square and dual root lattices requires rank at least 366 in degree seven and is impossible in prime degrees at least eleven. We compute three subgroup cohomology invariants through degree nine.</p>",
+  "language": "eng",
+  "keywords": [
+    "generic division algebras",
+    "rationality",
+    "matrix invariants",
+    "Severi–Brauer varieties",
+    "multiplicative invariant theory",
+    "integral lattices"
+  ]
+}
