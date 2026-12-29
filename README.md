@@ -16,6 +16,12 @@ Let $Z_a = k(M_a^2)^{\mathrm{PGL}_a}$ for simultaneous conjugation by the algebr
 - **Theorem 9.1** gives a necessary rank bound of 366 for the specified signed permutation comparisons in degree seven and rules them out in prime degrees at least eleven. It leaves the stabilization level of the center undetermined.
 - **Propositions 10.1 and 10.2** concern relative lattice obstructions. Section 11 gives the subgroup census for degrees two through nine. These results leave absolute rationality in degrees seven, eight and nine unresolved.
 
+## Lean 4 companion
+
+The separate Stage-1 archive for this manuscript contains the Lean sources, the compressed declaration export and two sets of replay reports. Its SCOPE.md and verification.json describe the coverage of each numbered result.
+
+The companion proves Proposition 10.1 with bar cochains and the norm on coinvariants. It identifies the center using the multiplication table of the two generic matrices. In a separate calculation it proves the ordered slice comparisons with 13 and 135 free variables in degrees six and fifteen. The identification of these slices with the generic centers, the geometric incidence argument and the full pentagon stabilization are still missing in Lean. **The proofs of absolute rationality in degrees six and fifteen are in the paper.** The signed permutation bound in Theorem 9.1 and the prime flasque nonvanishing in Proposition 10.2 also remain outside the formalization.
+
 ## Reproduce the finite checks
 
 Use Python 3.8 or later with assertions enabled. The program needs only the standard library and reads no external data.
@@ -34,3 +40,9 @@ The code checks finite calculations. The arguments for descent, generic fibers a
 ## Build and cite
 
 Run `tectonic main.tex` in this directory to rebuild the PDF. All references are included in the source. [Citation metadata](CITATION.cff) specifies the article as the preferred citation.
+
+The [SHA-256 manifest](SHA256SUMS.txt) covers the PDF, TeX source, finite checker, citation file and this README. It excludes the deposit metadata and the manifest itself. The companion has its own manifest.
+
+## Author contributions and use of AI
+
+Qian Peng and Peiwei Wu conceived the research program, shaped the mathematical framework and proof strategy, reviewed and revised the manuscript and the Lean 4 formalization scope, and take responsibility for the content of the paper. AI assistants (Antigravity and Codex) contributed to proof exploration, Lean 4 formalization, verification scripting, and manuscript drafting.

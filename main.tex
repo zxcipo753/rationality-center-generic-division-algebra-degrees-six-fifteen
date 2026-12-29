@@ -1,7 +1,7 @@
 \documentclass[11pt,letterpaper]{article}
 \usepackage[letterpaper,textwidth=6.08in,textheight=9.02in,centering,footskip=29pt]{geometry}
 \usepackage{amsmath,amssymb,amsthm,mathtools,booktabs}
-\usepackage[hidelinks,unicode]{hyperref}
+\usepackage[hidelinks]{hyperref}
 \hypersetup{pdftitle={Rationality of the center of the generic division algebra in degrees six and fifteen},pdfauthor={Qian Peng and Peiwei Wu}}
 \newtheorem{theorem}{Theorem}[section]
 \newtheorem{lemma}[theorem]{Lemma}
@@ -40,7 +40,7 @@
 \displaywidowpenalty=10000
 \raggedbottom
 \title{\vspace{-2.3em}Rationality of the center of the generic\\ division algebra in degrees six and fifteen}
-\author{Qian Peng\thanks{Corresponding author: \texttt{qianpeng@student.unimelb.edu.au}}\and Peiwei Wu}
+\author{Qian Peng\thanks{Corresponding author. \href{mailto:qianpeng@student.unimelb.edu.au}{qianpeng@student.unimelb.edu.au}.}\and Peiwei Wu}
 \date{December 29, 2026}
 \begin{document}
 \maketitle
@@ -78,7 +78,7 @@ For coprime odd $3\le m<n$, define $f(3)=4$ and $f(i)=(i-1)(i-2)/2$ for $i\ge5$.
  \quad\Longrightarrow\quad
  Z_{mn}\iso (Z_mZ_n)^{[(m^2-1)(n^2-1)-2]}.
 \]
-In particular we prove $Z_{15}\iso k^{[226]}$. Pieter Belmans's December 2026 preprint \cite{Be} announces rationality in degree five. We acknowledge the origin of the complementary triangles and parity lattice in that work. All arguments needed here are self-contained with respect to \cite{Be}. We use no theorem or unproved calculation from it. In particular Lemma~\ref{lem:five} proves a weaker stabilization bound sufficient for fifteen.
+In particular we prove $Z_{15}\iso k^{[226]}$. Pieter Belmans's December 2026 preprint \cite{Be} announces rationality in degree five. We adapt his comparison lattice and give a direct proof of the weaker stabilization bound needed for fifteen in Lemma~\ref{lem:five}. The proof uses no rationality theorem in degree five.
 
 Sections~\ref{sec:rank} and \ref{sec:coh} distinguish a restriction on integral lattice comparisons from an obstruction over a specified base. Rationality in degrees seven, eight and nine remains open in this paper, as does the general problem in higher degrees.
 
@@ -216,7 +216,7 @@ Set $U_0=U\cap(S_0\oplus T)$. This is $L$-invariant and dominates $Y$, since at 
 \[
  L\times\bigl(\ker\lambda_x\cap (E\otimes_F F(Y))^\times\bigr).
 \]
-Taking left $L$-invariants removes the first factor, and the remaining central identification is ordinary scalar multiplication on the second. The quotient fiber is therefore the unit open of $\PP(\ker\lambda_x)\simeq\PP^\delta$. This computation is a quotient of schemes and excludes a purely inseparable ambiguity.
+Taking left $L$-invariants removes the first factor, and the remaining central identification is ordinary scalar multiplication on the second. Indeed, $L$ meets the central copy of $\Gm$ trivially in $L\times T_E$, and the two actions commute. The quotient fiber is therefore the unit open of $\PP(\ker\lambda_x)\simeq\PP^\delta$. This computation is a quotient of schemes and excludes a purely inseparable ambiguity.
 
 On the other hand $U_0$ is a nonempty open in $A^{n-j}\oplus B^m$. The first entry of each tuple is invertible on a dense open. Left multiplication by its inverse normalizes it uniquely to one. Thus $F(U_0)^L$ is rational of transcendence degree
 \[
@@ -540,7 +540,7 @@ In \eqref{eq:lat} descend the last $U$ over $I\otimes I\oplus U$, which contains
 \end{proof}
 
 \section{A pentagon calculation in degree five}\label{sec:five}
-The two reductions in Corollary~\ref{cor:odd} leave considerable freedom in degree fifteen. We exploit it by adjoining five vertex coordinates to a rank-$26$ comparison. They allow the parity constraint to be removed by two integral changes of variables. The complementary triangles and the parity construction are due to Belmans \cite[\S\S3--4]{Be}. We give all the lattice and descent arguments here. The resulting bound is $25$, whereas Proposition~\ref{prop:odd} supplies only $20$ variables for $Z_5$ itself. Thus this lemma alone does not prove rationality of $Z_5$.
+The two reductions in Corollary~\ref{cor:odd} leave considerable freedom in degree fifteen. We exploit it by adjoining five vertex coordinates to a rank-$26$ comparison. They allow the parity constraint to be removed by two integral changes of variables. We follow Belmans \cite[Lemmas~8, 10 and 12, Definition~13 and Lemma~17]{Be} for the complementary triangles, the pentagon extension and the splitting of the comparison lattice. We remove the lift coefficients by a coprime-index argument and use the five extra coordinates for the final two shears. We give all the lattice and descent arguments here. The resulting bound is $25$, whereas Proposition~\ref{prop:odd} supplies only $20$ variables for $Z_5$ itself. Thus this lemma alone does not prove rationality of $Z_5$.
 
 \begin{lemma}\label{lem:five}
 For $W=\bigwedge^2 I_5$ and every field $k$,
@@ -636,7 +636,7 @@ Every halving in the lattice calculation took place on integral vectors with eve
 \end{proof}
 
 \section{Signed permutation comparisons in prime degree}\label{sec:rank}
-A signed permutation lattice has an integral basis permuted up to signs. Lemma~\ref{lem:five} suggests comparing a lattice with $J$ by placing both in a common lattice. Requiring signed permutation quotients is restrictive even before one tries to remove coefficients from the monomial action.
+A signed permutation lattice has an integral basis permuted up to signs. For ordinary permutation quotients the tensor square $I_p\otimes I_p$ is equivalent to $J_p$ at $p=5,7$ and fails to be equivalent for primes $p>7$ \cite{BBL,B}. See also \cite[Proposition~2]{Be}. Here we allow signs and keep track of the rank. Lemma~\ref{lem:five} suggests comparing a lattice with $J$ by placing both in a common lattice. Requiring signed permutation quotients is restrictive even before one tries to remove coefficients from the monomial action.
 
 \begin{theorem}\label{th:prime}
 Let $p\ge5$ be prime, and take $M=\bigwedge^2 I_p$ or $M=I_p\otimes I_p$. Suppose there are exact sequences of $S_p$-lattices
@@ -700,7 +700,7 @@ Use $A=A_n$ from Lemma~\ref{lem:form}, including the loops. For a finite group $
 This kernel has a simple description for $A$ by the restriction calculation of Lemire and Lorenz \cite[\S4]{LL}.
 
 \begin{proposition}\label{prop:coh}
-For $H\le S_n$ let $d_H$ be the gcd of its vertex orbit sizes and $l_H$ the lcm of all $d_{\langle g\rangle}$ for $g\in H$. Then
+For $n\ge1$ and $H\le S_n$ let $d_H$ be the gcd of its vertex orbit sizes and $l_H$ the lcm of all $d_{\langle g\rangle}$ for $g\in H$. Then
 \begin{equation}\label{eq:coh}
  \Sha(H,A)\simeq\Z/(d_H/l_H)\Z,\qquad
  H^1(H,A)\simeq I^H/\partial((U\otimes U)^H).
@@ -719,10 +719,10 @@ Finally apply invariants to
  0\longrightarrow L^*\longrightarrow\Hom(L,\Q)
  \longrightarrow\Hom(L,\Q/\Z)\longrightarrow0 .
 \]
-The rational term has no higher cohomology by averaging. Both invariant Hom groups factor through $L_H$, so the cokernel is dual to its torsion. The norm $L_H\to L^H$ is an isomorphism over $\Q$ and has free target. Its kernel, by definition $\widehat H^{-1}(H,L)$, is therefore exactly that torsion.
+The rational term has no higher cohomology by averaging. Both invariant Hom groups factor through $L_H$, so the cokernel is dual to its torsion. The norm $L_H\to L^H$ is an isomorphism over $\Q$ and has free target. Its kernel, by definition $\widehat H^{-1}(H,L)$, is therefore exactly that torsion. A finite abelian group and its character dual have the same invariant factors. Identifying the two groups by a choice of cyclic factors is noncanonical.
 \end{proof}
 
-A permutation lattice has a basis permuted by the group. A direct summand of one is called invertible. In a flasque resolution $0\to A\to P\to F\to0$, the lattice $P$ is permutation and $\widehat H^{-1}(H,F)=0$ for every subgroup $H$. The flasque class is the class of $F$ up to addition of permutation summands \cite{EM,CTS}.
+A permutation lattice has a basis permuted by the group. A direct summand of one is called invertible. In a flasque resolution $0\to A\to P\to F\to0$, the lattice $P$ is permutation and $\widehat H^{-1}(H,F)=0$ for every subgroup $H$. The flasque class is the class of $F$ up to addition of permutation summands \cite{EM,CTS}. The composite-degree obstruction is due to Lemire and Lorenz \cite[\S4]{LL}. For primes, see Bessenrodt and Le Bruyn \cite[Proposition~3 and Corollary~1(a)]{BBL}. Adding the permutation lattice of loops does not change the class. We give the witnesses and the normalizer argument explicitly.
 
 \begin{proposition}\label{prop:flasque}
 For $n=4,6,8,9$ the flasque class of $A_n$ is noninvertible. For $n=8,9$ it remains noninvertible on a Sylow $2$-subgroup and a Sylow $3$-subgroup, respectively. For prime $p$ the lattice $A_p$ is invertible, but its flasque class is nonzero for $p\ge5$.
@@ -795,8 +795,14 @@ The chart tests use exact first-order arithmetic over $\Q$ and prime fields of o
 
 These finite calculations reproduce Table~\ref{tab:coh} and test the indicated identities and examples. Torsor descent, the generic fiber arguments, the arbitrary-field assertions and the prime-degree obstruction are proved in the text. The calculations do not establish the rationality theorems.
 
+\newpage
+\section*{Formalization}
+The Stage-1 Lean 4 companion proves Proposition~\ref{prop:coh} using explicit bar cochains and the norm on coinvariants. It also proves the resolution obstructions in the specified composite degrees and constructs a permutation retraction in prime degree. The nonvanishing assertion for primes $p\ge5$ in Proposition~\ref{prop:flasque} and the signed permutation bounds in Theorem~\ref{th:prime} remain outside the formalization.
+
+The companion identifies the center of the generic division ring with the field generated by the multiplication table and the coordinates of the unit and the two generators in a word basis. It tests invariance under simultaneous matrix algebra automorphisms over commutative rings. Separately, it proves the relative field comparisons on ordered coordinates with $13$ variables in degree six and $135$ in degree fifteen, as well as the integral pentagon calculations. The identification of the center with the ordered slice, the geometric incidence arguments and the stabilization in Lemma~\ref{lem:five} remain to be formalized. Thus the rationality assertions for $Z_6$ and $Z_{15}$ are proved here on paper only. The finite computations in Section~\ref{sec:finite} are separate from the Lean proofs.
+
 \section*{Author contributions and use of AI}
-Qian Peng and Peiwei Wu conceived the research program, shaped the mathematical framework and proof strategy, reviewed and revised the manuscript, and take responsibility for the content of the paper. AI assistants (Antigravity and Codex) contributed to proof exploration, verification scripting, and manuscript drafting.
+Qian Peng and Peiwei Wu conceived the research program, shaped the mathematical framework and proof strategy, reviewed and revised the manuscript and the Lean 4 formalization scope, and take responsibility for the content of the paper. AI assistants (Antigravity and Codex) contributed to proof exploration, Lean 4 formalization, verification scripting, and manuscript drafting.
 
 \begin{thebibliography}{99}
 \small
@@ -808,7 +814,7 @@ A. Auel, E. Brussel, S. Garibaldi and U. Vishne,
 
 \bibitem{Be}
 P. Belmans, \href{https://arxiv.org/abs/2612.01836}{The generic division algebra of degree 5 has rational center},
-preprint, December 2026, \href{https://arxiv.org/abs/2612.01836}{arXiv:2612.01836}.
+preprint (2026), \href{https://arxiv.org/abs/2612.01836}{arXiv:2612.01836}.
 
 \bibitem{B}
 E. Beneish, \doi{10.1090/S0002-9947-98-02202-8}{Induction theorems on the stable rationality of the center of the ring of generic matrices},

@@ -3,7 +3,7 @@
   "publication_type": "preprint",
   "title": "Rationality of the center of the generic division algebra in degrees six and fifteen",
   "publication_date": "2026-12-29",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "creators": [
     {
       "name": "Peng, Qian",
@@ -16,7 +16,7 @@
       "affiliations": []
     }
   ],
-  "description": "<p>For every field <em>k</em>, we prove that the centers of the generic division algebras of degrees six and fifteen are rational over <em>k</em> of transcendence degrees 37 and 226, respectively. In degree six we impose the condition that the eigenlines of one generic matrix lie on a common Segre variety. A linear section of the space of factored columns makes the generic incidence fiber rational after adjoining one variable. The other projection leads to unordered points on a product of Severi–Brauer varieties. For coprime odd degrees satisfying an explicit numerical bound, the center in product degree is a pure extension of an independent compositum of the two centers. For degree fifteen we prove a separate stabilization bound using pentagons on five vertices. A signed permutation comparison of the exterior square and dual root lattices requires rank at least 366 in degree seven and is impossible in prime degrees at least eleven. We compute three subgroup cohomology invariants through degree nine.</p>",
+  "description": "<p>For every field <em>k</em>, we prove that the centers of the generic division algebras of degrees six and fifteen are rational over <em>k</em> of transcendence degrees 37 and 226, respectively. In degree six we impose the condition that the eigenlines of one generic matrix lie on a common Segre variety. A linear section of the space of factored columns makes the generic incidence fiber rational after adjoining one variable. The other projection leads to unordered points on a product of Severi–Brauer varieties. For coprime odd degrees satisfying an explicit numerical bound, the center in product degree is a pure extension of an independent compositum of the two centers. For degree fifteen we prove a separate stabilization bound using pentagons on five vertices. A signed permutation comparison of the exterior square and dual root lattices requires rank at least 366 in degree seven and is impossible in prime degrees at least eleven. We compute three subgroup cohomology invariants through degree nine.</p><p>The Stage-1 Lean 4 companion proves the cohomology formulas of Proposition 10.1 and relative field comparisons on ordered coordinates, while rationality in degrees 6 and 15 remains unproved in Lean.</p>",
   "language": "eng",
   "keywords": [
     "generic division algebras",
@@ -25,5 +25,12 @@
     "Severi–Brauer varieties",
     "multiplicative invariant theory",
     "integral lattices"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/zxcipo753/rationality-center-generic-division-algebra-degrees-six-fifteen",
+      "scheme": "url",
+      "relation": "isSupplementTo"
+    }
   ]
 }
